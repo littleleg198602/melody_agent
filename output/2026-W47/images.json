@@ -1,0 +1,30 @@
+{
+  "week": "2026-W47",
+  "created_at": "2026-11-15T13:55:45.211Z",
+  "images": [
+    {
+      "event_title": "FIFA World Cup 2026 Qualifier: Czech Republic vs. Croatia",
+      "slug": "fifa-world-cup-2026-qualifier-czech-republic-vs-croatia",
+      "file": "output/2026-W47/images/fifa-world-cup-2026-qualifier-czech-republic-vs-croatia.png",
+      "status": "skipped"
+    },
+    {
+      "event_title": "Formula 1: Brazilian Grand Prix",
+      "slug": "formula-1-brazilian-grand-prix-2026",
+      "file": "output/2026-W47/images/formula-1-brazilian-grand-prix-2026.png",
+      "status": "skipped"
+    },
+    {
+      "event_title": "International Students' Day",
+      "slug": "international-students-day-2026",
+      "file": "output/2026-W47/images/international-students-day-2026.png",
+      "status": "skipped"
+    },
+    {
+      "event_title": "UEFA Nations League: Netherlands vs. Greece",
+      "slug": "uefa-nations-league-netherlands-vs-greece-2026",
+      "file": "output/2026-W47/images/uefa-nations-league-netherlands-vs-greece-2026.png",
+      "status": "skipped"
+    }
+  ]
+}

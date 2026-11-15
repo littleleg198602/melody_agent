@@ -1595,3 +1595,37 @@
 [2026-11-08T13:23:59.906Z] [INFO] Created image manifest: output/2026-W46/images.json
 [2026-11-08T13:23:59.907Z] [INFO] Generate images finished successfully
 [2026-11-08T13:23:59.911Z] [INFO] Weekly agent finished successfully
+[2026-11-15T13:55:26.313Z] [INFO] Weekly agent started
+[2026-11-15T13:55:26.316Z] [INFO] Running step: scripts/create-weekly-overview.js
+[2026-11-15T13:55:26.415Z] [INFO] Create weekly overview started
+[2026-11-15T13:55:26.419Z] [INFO] Calculated target week: 2026-W47, from 2026-11-16 to 2026-11-22
+[2026-11-15T13:55:26.420Z] [INFO] Selected source mode: OpenAI Responses API with web search.
+[2026-11-15T13:55:33.572Z] [INFO] Overview generated_at set by script: 2026-11-15T13:55:33.571Z
+[2026-11-15T13:55:33.577Z] [INFO] Raw events returned: 5
+[2026-11-15T13:55:33.590Z] [INFO] Events after filtering: 5
+[2026-11-15T13:55:33.590Z] [INFO] Final selected event order: 1. FIFA World Cup 2026 Qualifier: Czech Republic vs. Croatia | 2. Formula 1: Brazilian Grand Prix | 3. International Students' Day | 3. MotoGP: Malaysian Grand Prix | 9. UEFA Nations League: Netherlands vs. Greece
+[2026-11-15T13:55:33.591Z] [INFO] Final selected tone values: FIFA World Cup 2026 Qualifier: Czech Republic vs. Croatia: fan_hype | Formula 1: Brazilian Grand Prix: fan_hype | International Students' Day: celebration | MotoGP: Malaysian Grand Prix: fan_hype | UEFA Nations League: Netherlands vs. Greece: fan_hype
+[2026-11-15T13:55:33.591Z] [INFO] Final selected language_policy values: FIFA World Cup 2026 Qualifier: Czech Republic vs. Croatia: english | Formula 1: Brazilian Grand Prix: english | International Students' Day: bilingual_cs_en | MotoGP: Malaysian Grand Prix: english | UEFA Nations League: Netherlands vs. Greece: english
+[2026-11-15T13:55:33.592Z] [INFO] Created weekly overview: data/weekly/2026-W47.json
+[2026-11-15T13:55:33.592Z] [INFO] Create weekly overview finished successfully
+[2026-11-15T13:55:33.648Z] [INFO] Running step: scripts/generate-image-prompts.js
+[2026-11-15T13:55:33.746Z] [INFO] Generate image prompts started
+[2026-11-15T13:55:33.751Z] [INFO] Reading weekly overview: data/weekly/2026-W47.json
+[2026-11-15T13:55:33.752Z] [INFO] Found 4 waiting events with generate_image=true for 2026-W47
+[2026-11-15T13:55:45.032Z] [INFO] Raw OpenAI prompt response preview: { "items": [ { "event_title": "FIFA World Cup 2026 Qualifier: Czech Republic vs. Croatia", "date": "2026-11-15", "category": "sport", "tone": "fan_hype", "event_origin": "sport", "language_policy": "english", "composition_type": "stadium_atmosphere", "text_on_image": "World Football Night", "text_on_image_cs": "", "text_on_image_en": "World Football Night", "image_prompt": "Create a premium cinematic social media campaign poster for TikTok, Instagram Reels, and Facebook vertical 9:16 format. Sho
+[2026-11-15T13:55:45.034Z] [INFO] Prompt count after validation and image-topic filtering: 4
+[2026-11-15T13:55:45.035Z] [INFO] Prompts created_at set by script: 2026-11-15T13:55:45.033Z
+[2026-11-15T13:55:45.036Z] [INFO] Created image prompts: output/2026-W47/prompts.json
+[2026-11-15T13:55:45.037Z] [INFO] Generate image prompts finished successfully
+[2026-11-15T13:55:45.104Z] [INFO] Running step: scripts/generate-images.js
+[2026-11-15T13:55:45.205Z] [INFO] Generate images started
+[2026-11-15T13:55:45.209Z] [INFO] Reading image prompts: output/2026-W47/prompts.json
+[2026-11-15T13:55:45.211Z] [INFO] Image generation controls: generate_images=false, max_images=1, target_slug=(none), selected=4
+[2026-11-15T13:55:45.211Z] [INFO] Image generation disabled because GENERATE_IMAGES is not true
+[2026-11-15T13:55:45.212Z] [INFO] Dry run: would generate image for FIFA World Cup 2026 Qualifier: Czech Republic vs. Croatia at output/2026-W47/images/fifa-world-cup-2026-qualifier-czech-republic-vs-croatia.png
+[2026-11-15T13:55:45.212Z] [INFO] Dry run: would generate image for Formula 1: Brazilian Grand Prix at output/2026-W47/images/formula-1-brazilian-grand-prix-2026.png
+[2026-11-15T13:55:45.212Z] [INFO] Dry run: would generate image for International Students' Day at output/2026-W47/images/international-students-day-2026.png
+[2026-11-15T13:55:45.213Z] [INFO] Dry run: would generate image for UEFA Nations League: Netherlands vs. Greece at output/2026-W47/images/uefa-nations-league-netherlands-vs-greece-2026.png
+[2026-11-15T13:55:45.213Z] [INFO] Created image manifest: output/2026-W47/images.json
+[2026-11-15T13:55:45.214Z] [INFO] Generate images finished successfully
+[2026-11-15T13:55:45.218Z] [INFO] Weekly agent finished successfully
