@@ -1629,3 +1629,37 @@
 [2026-11-15T13:55:45.213Z] [INFO] Created image manifest: output/2026-W47/images.json
 [2026-11-15T13:55:45.214Z] [INFO] Generate images finished successfully
 [2026-11-15T13:55:45.218Z] [INFO] Weekly agent finished successfully
+[2026-11-22T14:33:35.031Z] [INFO] Weekly agent started
+[2026-11-22T14:33:35.034Z] [INFO] Running step: scripts/create-weekly-overview.js
+[2026-11-22T14:33:35.139Z] [INFO] Create weekly overview started
+[2026-11-22T14:33:35.143Z] [INFO] Calculated target week: 2026-W48, from 2026-11-23 to 2026-11-29
+[2026-11-22T14:33:35.144Z] [INFO] Selected source mode: OpenAI Responses API with web search.
+[2026-11-22T14:33:40.987Z] [INFO] Overview generated_at set by script: 2026-11-22T14:33:40.986Z
+[2026-11-22T14:33:40.991Z] [INFO] Raw events returned: 4
+[2026-11-22T14:33:41.000Z] [INFO] Events after filtering: 4
+[2026-11-22T14:33:41.000Z] [INFO] Final selected event order: 1. UCI Cyclo-cross World Cup Round in Tábor | 4. Independent Czechoslovak State Day | 9. Vera Čáslavská Olympic Hopes Cup 2026 | 9. HC Sparta Praha vs. HC Škoda Plzeň
+[2026-11-22T14:33:41.001Z] [INFO] Final selected tone values: UCI Cyclo-cross World Cup Round in Tábor: fan_hype | Independent Czechoslovak State Day: celebration | Vera Čáslavská Olympic Hopes Cup 2026: fan_hype | HC Sparta Praha vs. HC Škoda Plzeň: fan_hype
+[2026-11-22T14:33:41.002Z] [INFO] Final selected language_policy values: UCI Cyclo-cross World Cup Round in Tábor: czech | Independent Czechoslovak State Day: czech | Vera Čáslavská Olympic Hopes Cup 2026: czech | HC Sparta Praha vs. HC Škoda Plzeň: czech
+[2026-11-22T14:33:41.003Z] [INFO] Created weekly overview: data/weekly/2026-W48.json
+[2026-11-22T14:33:41.004Z] [INFO] Create weekly overview finished successfully
+[2026-11-22T14:33:41.062Z] [INFO] Running step: scripts/generate-image-prompts.js
+[2026-11-22T14:33:41.162Z] [INFO] Generate image prompts started
+[2026-11-22T14:33:41.167Z] [INFO] Reading weekly overview: data/weekly/2026-W48.json
+[2026-11-22T14:33:41.168Z] [INFO] Found 4 waiting events with generate_image=true for 2026-W48
+[2026-11-22T14:33:51.559Z] [INFO] Raw OpenAI prompt response preview: { "items": [ { "event_title": "UCI Cyclo-cross World Cup Round in Tábor", "date": "2026-11-29", "category": "sport", "tone": "fan_hype", "event_origin": "sport", "language_policy": "czech", "composition_type": "stadium_atmosphere", "text_on_image": "Světový cyklokros v Táboře", "text_on_image_cs": "Světový cyklokros v Táboře", "text_on_image_en": "", "image_prompt": "Create a premium cinematic social media poster for TikTok, Instagram Reels, and Facebook vertical 9:16 format. The scene shows a d
+[2026-11-22T14:33:51.563Z] [INFO] Prompt count after validation and image-topic filtering: 4
+[2026-11-22T14:33:51.563Z] [INFO] Prompts created_at set by script: 2026-11-22T14:33:51.562Z
+[2026-11-22T14:33:51.564Z] [INFO] Created image prompts: output/2026-W48/prompts.json
+[2026-11-22T14:33:51.566Z] [INFO] Generate image prompts finished successfully
+[2026-11-22T14:33:51.631Z] [INFO] Running step: scripts/generate-images.js
+[2026-11-22T14:33:51.732Z] [INFO] Generate images started
+[2026-11-22T14:33:51.737Z] [INFO] Reading image prompts: output/2026-W48/prompts.json
+[2026-11-22T14:33:51.738Z] [INFO] Image generation controls: generate_images=false, max_images=1, target_slug=(none), selected=4
+[2026-11-22T14:33:51.739Z] [INFO] Image generation disabled because GENERATE_IMAGES is not true
+[2026-11-22T14:33:51.739Z] [INFO] Dry run: would generate image for UCI Cyclo-cross World Cup Round in Tábor at output/2026-W48/images/uci-cyclo-cross-world-cup-tabor-2026.png
+[2026-11-22T14:33:51.739Z] [INFO] Dry run: would generate image for Independent Czechoslovak State Day at output/2026-W48/images/independent-czechoslovak-state-day-2026.png
+[2026-11-22T14:33:51.740Z] [INFO] Dry run: would generate image for Vera Čáslavská Olympic Hopes Cup 2026 at output/2026-W48/images/vera-caslavska-olympic-hopes-cup-2026.png
+[2026-11-22T14:33:51.740Z] [INFO] Dry run: would generate image for HC Sparta Praha vs. HC Škoda Plzeň at output/2026-W48/images/hc-sparta-praha-vs-hc-skoda-plzen-2026.png
+[2026-11-22T14:33:51.741Z] [INFO] Created image manifest: output/2026-W48/images.json
+[2026-11-22T14:33:51.741Z] [INFO] Generate images finished successfully
+[2026-11-22T14:33:51.745Z] [INFO] Weekly agent finished successfully
