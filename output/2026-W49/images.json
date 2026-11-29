@@ -1,0 +1,36 @@
+{
+  "week": "2026-W49",
+  "created_at": "2026-11-29T15:32:59.123Z",
+  "images": [
+    {
+      "event_title": "Futnet World Championships 2026",
+      "slug": "futnet-world-championships-2026",
+      "file": "output/2026-W49/images/futnet-world-championships-2026.png",
+      "status": "skipped"
+    },
+    {
+      "event_title": "HC Sparta Praha vs. Rytíři Kladno",
+      "slug": "hc-sparta-praha-vs-rytiri-kladno",
+      "file": "output/2026-W49/images/hc-sparta-praha-vs-rytiri-kladno.png",
+      "status": "skipped"
+    },
+    {
+      "event_title": "HC Vítkovice Ridera vs. HC Škoda Plzeň",
+      "slug": "hc-vitkovice-ridera-vs-hc-skoda-plzen",
+      "file": "output/2026-W49/images/hc-vitkovice-ridera-vs-hc-skoda-plzen.png",
+      "status": "skipped"
+    },
+    {
+      "event_title": "HC Sparta Praha vs. Bílí Tygři Liberec",
+      "slug": "hc-sparta-praha-vs-bili-tygri-liberec",
+      "file": "output/2026-W49/images/hc-sparta-praha-vs-bili-tygri-liberec.png",
+      "status": "skipped"
+    },
+    {
+      "event_title": "HC Vítkovice Ridera vs. Bílí Tygři Liberec",
+      "slug": "hc-vitkovice-ridera-vs-bili-tygri-liberec",
+      "file": "output/2026-W49/images/hc-vitkovice-ridera-vs-bili-tygri-liberec.png",
+      "status": "skipped"
+    }
+  ]
+}

@@ -1663,3 +1663,38 @@
 [2026-11-22T14:33:51.741Z] [INFO] Created image manifest: output/2026-W48/images.json
 [2026-11-22T14:33:51.741Z] [INFO] Generate images finished successfully
 [2026-11-22T14:33:51.745Z] [INFO] Weekly agent finished successfully
+[2026-11-29T15:32:24.484Z] [INFO] Weekly agent started
+[2026-11-29T15:32:24.488Z] [INFO] Running step: scripts/create-weekly-overview.js
+[2026-11-29T15:32:24.589Z] [INFO] Create weekly overview started
+[2026-11-29T15:32:24.593Z] [INFO] Calculated target week: 2026-W49, from 2026-11-30 to 2026-12-06
+[2026-11-29T15:32:24.594Z] [INFO] Selected source mode: OpenAI Responses API with web search.
+[2026-11-29T15:32:32.647Z] [INFO] Overview generated_at set by script: 2026-11-29T15:32:32.647Z
+[2026-11-29T15:32:32.651Z] [INFO] Raw events returned: 5
+[2026-11-29T15:32:32.660Z] [INFO] Events after filtering: 5
+[2026-11-29T15:32:32.661Z] [INFO] Final selected event order: 9. Futnet World Championships 2026 | 9. HC Sparta Praha vs. Rytíři Kladno | 9. HC Vítkovice Ridera vs. HC Škoda Plzeň | 9. HC Sparta Praha vs. Bílí Tygři Liberec | 9. HC Vítkovice Ridera vs. Bílí Tygři Liberec
+[2026-11-29T15:32:32.661Z] [INFO] Final selected tone values: Futnet World Championships 2026: fan_hype | HC Sparta Praha vs. Rytíři Kladno: fan_hype | HC Vítkovice Ridera vs. HC Škoda Plzeň: fan_hype | HC Sparta Praha vs. Bílí Tygři Liberec: fan_hype | HC Vítkovice Ridera vs. Bílí Tygři Liberec: fan_hype
+[2026-11-29T15:32:32.662Z] [INFO] Final selected language_policy values: Futnet World Championships 2026: czech | HC Sparta Praha vs. Rytíři Kladno: czech | HC Vítkovice Ridera vs. HC Škoda Plzeň: czech | HC Sparta Praha vs. Bílí Tygři Liberec: czech | HC Vítkovice Ridera vs. Bílí Tygři Liberec: czech
+[2026-11-29T15:32:32.663Z] [INFO] Created weekly overview: data/weekly/2026-W49.json
+[2026-11-29T15:32:32.663Z] [INFO] Create weekly overview finished successfully
+[2026-11-29T15:32:32.722Z] [INFO] Running step: scripts/generate-image-prompts.js
+[2026-11-29T15:32:32.823Z] [INFO] Generate image prompts started
+[2026-11-29T15:32:32.827Z] [INFO] Reading weekly overview: data/weekly/2026-W49.json
+[2026-11-29T15:32:32.829Z] [INFO] Found 5 waiting events with generate_image=true for 2026-W49
+[2026-11-29T15:32:58.945Z] [INFO] Raw OpenAI prompt response preview: { "items": [ { "event_title": "Futnet World Championships 2026", "date": "2026-12-03", "category": "sport", "tone": "fan_hype", "event_origin": "sport", "language_policy": "czech", "composition_type": "stadium_atmosphere", "text_on_image": "Světový šampionát ve futnetu 2026", "text_on_image_cs": "Světový šampionát ve futnetu 2026", "text_on_image_en": "", "image_prompt": "Create a premium cinematic social media campaign poster for the Futnet World Championships 2026, showing a dramatic stadium n
+[2026-11-29T15:32:58.948Z] [INFO] Prompt count after validation and image-topic filtering: 5
+[2026-11-29T15:32:58.949Z] [INFO] Prompts created_at set by script: 2026-11-29T15:32:58.948Z
+[2026-11-29T15:32:58.950Z] [INFO] Created image prompts: output/2026-W49/prompts.json
+[2026-11-29T15:32:58.950Z] [INFO] Generate image prompts finished successfully
+[2026-11-29T15:32:59.018Z] [INFO] Running step: scripts/generate-images.js
+[2026-11-29T15:32:59.116Z] [INFO] Generate images started
+[2026-11-29T15:32:59.121Z] [INFO] Reading image prompts: output/2026-W49/prompts.json
+[2026-11-29T15:32:59.122Z] [INFO] Image generation controls: generate_images=false, max_images=1, target_slug=(none), selected=5
+[2026-11-29T15:32:59.123Z] [INFO] Image generation disabled because GENERATE_IMAGES is not true
+[2026-11-29T15:32:59.123Z] [INFO] Dry run: would generate image for Futnet World Championships 2026 at output/2026-W49/images/futnet-world-championships-2026.png
+[2026-11-29T15:32:59.123Z] [INFO] Dry run: would generate image for HC Sparta Praha vs. Rytíři Kladno at output/2026-W49/images/hc-sparta-praha-vs-rytiri-kladno.png
+[2026-11-29T15:32:59.124Z] [INFO] Dry run: would generate image for HC Vítkovice Ridera vs. HC Škoda Plzeň at output/2026-W49/images/hc-vitkovice-ridera-vs-hc-skoda-plzen.png
+[2026-11-29T15:32:59.124Z] [INFO] Dry run: would generate image for HC Sparta Praha vs. Bílí Tygři Liberec at output/2026-W49/images/hc-sparta-praha-vs-bili-tygri-liberec.png
+[2026-11-29T15:32:59.125Z] [INFO] Dry run: would generate image for HC Vítkovice Ridera vs. Bílí Tygři Liberec at output/2026-W49/images/hc-vitkovice-ridera-vs-bili-tygri-liberec.png
+[2026-11-29T15:32:59.125Z] [INFO] Created image manifest: output/2026-W49/images.json
+[2026-11-29T15:32:59.126Z] [INFO] Generate images finished successfully
+[2026-11-29T15:32:59.130Z] [INFO] Weekly agent finished successfully
