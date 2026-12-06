@@ -1698,3 +1698,38 @@
 [2026-11-29T15:32:59.125Z] [INFO] Created image manifest: output/2026-W49/images.json
 [2026-11-29T15:32:59.126Z] [INFO] Generate images finished successfully
 [2026-11-29T15:32:59.130Z] [INFO] Weekly agent finished successfully
+[2026-12-06T15:38:56.403Z] [INFO] Weekly agent started
+[2026-12-06T15:38:56.406Z] [INFO] Running step: scripts/create-weekly-overview.js
+[2026-12-06T15:38:56.500Z] [INFO] Create weekly overview started
+[2026-12-06T15:38:56.504Z] [INFO] Calculated target week: 2026-W50, from 2026-12-07 to 2026-12-13
+[2026-12-06T15:38:56.505Z] [INFO] Selected source mode: OpenAI Responses API with web search.
+[2026-12-06T15:39:04.243Z] [INFO] Overview generated_at set by script: 2026-12-06T15:39:04.243Z
+[2026-12-06T15:39:04.247Z] [INFO] Raw events returned: 5
+[2026-12-06T15:39:04.255Z] [INFO] Events after filtering: 5
+[2026-12-06T15:39:04.256Z] [INFO] Final selected event order: 2. Den svatého Mikuláše | 3. F1 – Velká cena Abú Dhabí | 9. MS ve florbale mužů 2026 | 9. MS ve florbale mužů 2026 – Česká republika v akci | 9. UCI Cyclo-cross World Cup v Glasgow
+[2026-12-06T15:39:04.256Z] [INFO] Final selected tone values: Den svatého Mikuláše: celebration | F1 – Velká cena Abú Dhabí: fan_hype | MS ve florbale mužů 2026: fan_hype | MS ve florbale mužů 2026 – Česká republika v akci: fan_hype | UCI Cyclo-cross World Cup v Glasgow: fan_hype
+[2026-12-06T15:39:04.256Z] [INFO] Final selected language_policy values: Den svatého Mikuláše: czech | F1 – Velká cena Abú Dhabí: english | MS ve florbale mužů 2026: english | MS ve florbale mužů 2026 – Česká republika v akci: english | UCI Cyclo-cross World Cup v Glasgow: english
+[2026-12-06T15:39:04.257Z] [INFO] Created weekly overview: data/weekly/2026-W50.json
+[2026-12-06T15:39:04.257Z] [INFO] Create weekly overview finished successfully
+[2026-12-06T15:39:04.314Z] [INFO] Running step: scripts/generate-image-prompts.js
+[2026-12-06T15:39:04.404Z] [INFO] Generate image prompts started
+[2026-12-06T15:39:04.408Z] [INFO] Reading weekly overview: data/weekly/2026-W50.json
+[2026-12-06T15:39:04.410Z] [INFO] Found 5 waiting events with generate_image=true for 2026-W50
+[2026-12-06T15:39:25.349Z] [INFO] Raw OpenAI prompt response preview: { "items": [ { "event_title": "Den svatého Mikuláše", "date": "2026-12-07", "category": "czech_significant_day", "tone": "celebration", "event_origin": "czech_significant_day", "language_policy": "czech", "composition_type": "seasonal_symbolic_scene", "text_on_image": "Svatojánská noc", "text_on_image_cs": "Svatojánská noc", "text_on_image_en": "", "image_prompt": "Create a premium cinematic social media campaign poster for St. Nicholas Day in Czech language. Visible text must be exactly 'Svatoj
+[2026-12-06T15:39:25.352Z] [INFO] Prompt count after validation and image-topic filtering: 5
+[2026-12-06T15:39:25.352Z] [INFO] Prompts created_at set by script: 2026-12-06T15:39:25.351Z
+[2026-12-06T15:39:25.354Z] [INFO] Created image prompts: output/2026-W50/prompts.json
+[2026-12-06T15:39:25.354Z] [INFO] Generate image prompts finished successfully
+[2026-12-06T15:39:25.420Z] [INFO] Running step: scripts/generate-images.js
+[2026-12-06T15:39:25.513Z] [INFO] Generate images started
+[2026-12-06T15:39:25.518Z] [INFO] Reading image prompts: output/2026-W50/prompts.json
+[2026-12-06T15:39:25.519Z] [INFO] Image generation controls: generate_images=false, max_images=1, target_slug=(none), selected=5
+[2026-12-06T15:39:25.520Z] [INFO] Image generation disabled because GENERATE_IMAGES is not true
+[2026-12-06T15:39:25.520Z] [INFO] Dry run: would generate image for Den svatého Mikuláše at output/2026-W50/images/den-svateho-mikulase-2026.png
+[2026-12-06T15:39:25.520Z] [INFO] Dry run: would generate image for F1 – Velká cena Abú Dhabí at output/2026-W50/images/f1-velka-cena-abu-dhabi-2026.png
+[2026-12-06T15:39:25.521Z] [INFO] Dry run: would generate image for MS ve florbale mužů 2026 at output/2026-W50/images/ms-ve-florbale-muzu-2026-start.png
+[2026-12-06T15:39:25.521Z] [INFO] Dry run: would generate image for MS ve florbale mužů 2026 – Česká republika v akci at output/2026-W50/images/ms-ve-florbale-muzu-ceska-republika-2026.png
+[2026-12-06T15:39:25.521Z] [INFO] Dry run: would generate image for UCI Cyclo-cross World Cup v Glasgow at output/2026-W50/images/uci-cyclo-cross-world-cup-glasgow-2026.png
+[2026-12-06T15:39:25.522Z] [INFO] Created image manifest: output/2026-W50/images.json
+[2026-12-06T15:39:25.522Z] [INFO] Generate images finished successfully
+[2026-12-06T15:39:25.527Z] [INFO] Weekly agent finished successfully

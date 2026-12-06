@@ -1,0 +1,36 @@
+{
+  "week": "2026-W50",
+  "created_at": "2026-12-06T15:39:25.520Z",
+  "images": [
+    {
+      "event_title": "Den svatého Mikuláše",
+      "slug": "den-svateho-mikulase-2026",
+      "file": "output/2026-W50/images/den-svateho-mikulase-2026.png",
+      "status": "skipped"
+    },
+    {
+      "event_title": "F1 – Velká cena Abú Dhabí",
+      "slug": "f1-velka-cena-abu-dhabi-2026",
+      "file": "output/2026-W50/images/f1-velka-cena-abu-dhabi-2026.png",
+      "status": "skipped"
+    },
+    {
+      "event_title": "MS ve florbale mužů 2026",
+      "slug": "ms-ve-florbale-muzu-2026-start",
+      "file": "output/2026-W50/images/ms-ve-florbale-muzu-2026-start.png",
+      "status": "skipped"
+    },
+    {
+      "event_title": "MS ve florbale mužů 2026 – Česká republika v akci",
+      "slug": "ms-ve-florbale-muzu-ceska-republika-2026",
+      "file": "output/2026-W50/images/ms-ve-florbale-muzu-ceska-republika-2026.png",
+      "status": "skipped"
+    },
+    {
+      "event_title": "UCI Cyclo-cross World Cup v Glasgow",
+      "slug": "uci-cyclo-cross-world-cup-glasgow-2026",
+      "file": "output/2026-W50/images/uci-cyclo-cross-world-cup-glasgow-2026.png",
+      "status": "skipped"
+    }
+  ]
+}
